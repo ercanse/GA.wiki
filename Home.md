@@ -1,11 +1,20 @@
 ### Genetic algorithm
 
 Algorithm:
-    Represent population of candidate solutions as array of values
+
+    Randomly initialize population of candidate solutions
     While termination condition is not met:
-    Apply fitness evaluation
-    Take certain proportion of fittest individuals
-    Apply genetic operators to create next generation
+        Evaluate fitness of all candidates
+        # Select parents of next generation
+        Rank candidates on fitness
+        Select first half
+        # Apply genetic operators to create next generation
+        For each pair of candidates:
+        # Apply crossover
+            Pick random crossover point
+            Create two children by swapping values among them after that point
+        # Apply mutation
+            Randomly change values in offspring
 
 Details:
 * Approximate fitness function
