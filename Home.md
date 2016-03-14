@@ -1,4 +1,4 @@
-### Genetic algorithm
+## Genetic algorithm
 
 Algorithm:
 
@@ -34,3 +34,7 @@ Create problems consisting of a number of variables _v_ and clauses _c_.
 Clauses contain disjunction of positive/negative literals.
 A population consists of a number of individuals having _v_ genes with value 0/1.
 Objective function is number of clauses satisfied.
+
+### Resources
+* [Selection in genetic algorithms](https://en.wikipedia.org/wiki/Selection_%28genetic_algorithm%29)
+* [Fitness proportionate selection](https://en.wikipedia.org/wiki/Fitness_proportionate_selection#Java_-_stochastic_acceptance_O.281.29_version)
