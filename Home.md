@@ -37,4 +37,4 @@ Objective function is number of clauses satisfied.
 
 ### Resources
 * [Selection in genetic algorithms](https://en.wikipedia.org/wiki/Selection_%28genetic_algorithm%29)
-* [Fitness proportionate selection](https://en.wikipedia.org/wiki/Fitness_proportionate_selection#Java_-_stochastic_acceptance_O.281.29_version)
+* [Fitness proportionate selection](https://en.wikipedia.org/wiki/Fitness_proportionate_selection)
